@@ -1,0 +1,1 @@
+Create a public page that shows a OpenAI request list. Prefill three fictional requests for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live OpenAI account. No login.

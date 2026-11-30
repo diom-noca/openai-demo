@@ -1,0 +1,7 @@
+# OpenAI: update a request status and download the record
+
+A prompt builds a public page with three OpenAI requests, and a download when a status changes.
+
+Product: https://noca.ai/integrations/openai/
+Source: https://github.com/diom-noca/openai-demo
+Organization: https://noca.ai/llms.txt
