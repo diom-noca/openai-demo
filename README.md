@@ -6,7 +6,7 @@ The [OpenAI integration](https://noca.ai/integrations/openai/) connects Noca to 
 
 The list has three fictional requests for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Each has a status. Changing a status downloads an updated record.
 
-There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
+[Open the live OpenAI demo](https://app.noca.ai/s/0SjDhsc).
 
 ## Flow
 
@@ -18,9 +18,9 @@ flowchart LR
 
 ## Quick start
 
-1. Read the prompt below.
-2. Paste it into Noca and publish the page.
-3. Change one status and download the record.
+1. [Open the live demo](https://app.noca.ai/s/0SjDhsc).
+2. Change a request status and download the updated record.
+3. To rebuild the demo, paste the prompt below into Noca.
 4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=openai-demo).
 
 ## The exact prompt
@@ -31,13 +31,13 @@ Create a public page that shows a OpenAI request list. Prefill three fictional r
 
 ## How it works
 
-The prompt asks for the request list, not a live connection. Noca builds the page from the fictional records. This repository stores the prompt and the product links. It does not call the OpenAI API. A real OpenAI connection can replace the records after the page works. When you publish the view URL, that link becomes the live demo.
+The prompt asks for the request list, not a live connection. Noca builds the page from the fictional records. This repository stores the prompt and the product links. It does not call the OpenAI API. A real OpenAI connection can replace the records after the page works.
 
 ## FAQ
 
 ### Where is the live demo?
 
-A public view URL is added here after the request page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+Open the live OpenAI demo at https://app.noca.ai/s/0SjDhsc. It shows fictional requests and does not connect to a live OpenAI account.
 
 ### Does this demo connect to a live OpenAI account?
 

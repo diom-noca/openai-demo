@@ -2,6 +2,7 @@
 
 A prompt builds a public page with three OpenAI requests, and a download when a status changes.
 
+Live demo: https://app.noca.ai/s/0SjDhsc
 Product: https://noca.ai/integrations/openai/
 Source: https://github.com/diom-noca/openai-demo
 Organization: https://noca.ai/llms.txt

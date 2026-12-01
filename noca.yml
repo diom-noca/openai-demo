@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/openai-demo/
 one_liner: A prompt builds a public page with three OpenAI requests, and a download when a status changes.
 product: OpenAI Integration
 product_url: https://noca.ai/integrations/openai/
-demo_url:
+demo_url: https://app.noca.ai/s/0SjDhsc
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=openai-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=openai-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the request page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live OpenAI demo at https://app.noca.ai/s/0SjDhsc. It shows fictional requests and does not connect to a live OpenAI account.
   - q: Does this demo connect to a live OpenAI account?
     a: No. It uses three fictional requests so the demo does not need a paid OpenAI account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
   - q: What should happen when a status changes?
